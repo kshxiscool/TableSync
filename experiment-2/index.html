@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>TableSync Â· Experiment 2 (Data Entry &amp; Blueprint)</title>
+  <title>TableSync Â· Reservation Studio (Data Entry &amp; Blueprint)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
@@ -14,22 +14,22 @@
       <span class="brand-icon">TS</span>
       <span>
         <b>TableSync Studio</b>
-        <small>Experiment 2 Â· Source of Truth (submissions.json)</small>
+        <small>Reservation Studio Â· Source of Truth (submissions.json)</small>
       </span>
     </a>
     <div class="top-actions">
       <span class="status-pill"><i></i> submissions.json Active</span>
-      <a class="btn btn-light" href="http://localhost:3003" target="_blank">Open Exp 3 â†—</a>
-      <a class="btn btn-primary" href="http://localhost:3004" target="_blank">Open Exp 4 (Express Update Counter) â†—</a>
+      <a class="btn btn-light" href="http://localhost:3003" target="_blank">Manage Bookings â†—</a>
+      <a class="btn btn-primary" href="http://localhost:3004" target="_blank">View Analytics â†—</a>
     </div>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <span class="eyebrow">EXPERIMENT 02 Â· RESTAURANT BOOKING &amp; FLOOR BLUEPRINT</span>
+        <span class="eyebrow">Reservation Studio Â· RESTAURANT BOOKING &amp; FLOOR BLUEPRINT</span>
         <h1>Reserve. Manage.<br><em>Create the experience.</em></h1>
-        <p>Manage all restaurant dining reservations, menu courses, zones, and spatial floor dimensions in <code>submissions.json</code>. Whenever you edit an existing person here, their updated data streams into Experiment 3 and increments their Express.js update counter in Experiment 4.</p>
+        <p>Manage all restaurant dining reservations, menu courses, zones, and spatial floor dimensions in <code>submissions.json</code>. Whenever you edit an existing person here, their updated data streams into Booking Management and increments their Express.js update counter in Customer Analytics.</p>
         <div class="hero-tags">
           <span>â— Owns submissions.json (10 Sample Records)</span>
           <span>âœŽ Enter &amp; Edit Reservations</span>
@@ -40,7 +40,7 @@
         <div>
           <span class="eyebrow" style="color:#fcd34d;">ARCHITECTURE LINK</span>
           <h3>Single Source of Truth</h3>
-          <p><code>submissions.json</code> exists exclusively inside Experiment 2. Experiment 3 and Experiment 4 read from this folder and track edited records and customer update frequencies.</p>
+          <p><code>submissions.json</code> exists exclusively inside Reservation Studio. Booking Management and Customer Analytics read from this folder and track edited records and customer update frequencies.</p>
         </div>
         <div style="font-size:12px; color:#e8d8c5; border-top:1px solid rgba(255,255,255,0.18); padding-top:14px;">
           Port: <b>3002</b> &nbsp;|&nbsp; Linked Feed: <code>exp3-feed.json</code>
@@ -287,7 +287,7 @@
     </section>
 
     <footer>
-      <span><b>TableSync Experiment 2</b> Â· Owns <code>submissions.json</code></span>
+      <span><b>TableSync Reservation Studio</b> Â· Owns <code>submissions.json</code></span>
       <span id="syncLabel">Ready</span>
     </footer>
   </main>
@@ -296,4 +296,5 @@
   <script src="app.js"></script>
 </body>
 </html>
+
 

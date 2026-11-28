@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>TableSync Â· Experiment 3 (Edited Records, Alter &amp; Delete)</title>
+  <title>TableSync Â· Booking Management (Edited Records, Alter &amp; Delete)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
@@ -14,7 +14,7 @@
       <span class="brand-icon">TS</span>
       <span>
         <b>TableSync Delta Console</b>
-        <small>Experiment 3 Â· Edited Persons Monitor, Alter &amp; Delete</small>
+        <small>Booking Management Â· Edited Persons Monitor, Alter &amp; Delete</small>
       </span>
     </a>
     <div class="top-actions">
@@ -27,9 +27,9 @@
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <span class="eyebrow">EXPERIMENT 03 Â· EDITED RECORDS &amp; SCHEMA ALTERATION</span>
+        <span class="eyebrow">Booking Management Â· EDITED RECORDS &amp; SCHEMA ALTERATION</span>
         <h1>Track edits.<br><em>Alter &amp; refine.</em></h1>
-        <p>Experiment 3 reads directly from Experiment 2's <code>submissions.json</code> and displays <b>only the persons whose records were edited, altered, or deleted</b>, while letting you edit values, delete records, or alter JSON attributes live.</p>
+        <p>Booking Management reads directly from Reservation Studio's <code>submissions.json</code> and displays <b>only the persons whose records were edited, altered, or deleted</b>, while letting you edit values, delete records, or alter JSON attributes live.</p>
         <div class="hero-tags">
           <span>â— Zero Duplicate JSON (Linked to Exp 2)</span>
           <span>âœŽ Edit &amp; Delete Records</span>
@@ -40,7 +40,7 @@
         <div>
           <span class="eyebrow" style="color:#7dd3fc;">CROSS-EXPERIMENT LINK</span>
           <h3>Live Delta Filtering</h3>
-          <p>Unmodified records in Experiment 2 stay hidden here until edited. Use <b>Alter Attributes</b> below to inject new columns straight into Experiment 2's <code>submissions.json</code>.</p>
+          <p>Unmodified records in Reservation Studio stay hidden here until edited. Use <b>Alter Attributes</b> below to inject new columns straight into Reservation Studio's <code>submissions.json</code>.</p>
         </div>
         <div style="font-size:12px; color:#e8d8c5; border-top:1px solid rgba(255,255,255,0.18); padding-top:14px;">
           Port: <b>3003</b> &nbsp;|&nbsp; Source: <code>../experiment-2/submissions.json</code>
@@ -114,7 +114,7 @@
           <div class="panel-head">
             <div>
               <h3>Alter <code>submissions.json</code> Attributes</h3>
-              <p>Dynamically append new key-value attributes to Experiment 2's JSON file.</p>
+              <p>Dynamically append new key-value attributes to Reservation Studio's JSON file.</p>
             </div>
           </div>
 
@@ -173,7 +173,7 @@
     </section>
 
     <footer>
-      <span><b>TableSync Experiment 3</b> Â· Reads &amp; Alters <code>../experiment-2/submissions.json</code></span>
+      <span><b>TableSync Booking Management</b> Â· Reads &amp; Alters <code>../experiment-2/submissions.json</code></span>
       <span id="syncStatus">Ready</span>
     </footer>
   </main>
@@ -182,4 +182,5 @@
   <script src="app.js"></script>
 </body>
 </html>
+
 
